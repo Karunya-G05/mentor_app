@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692724315734",
+    "project_id": "mentor-app-3abae",
+    "storage_bucket": "mentor-app-3abae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692724315734:android:d73ce6466ad1893e552df7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDksxVTu7EUVFIct1lgK2WHum947fpJf_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
